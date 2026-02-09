@@ -1,0 +1,9 @@
+Requirements: 
+
+1. GCC compiler
+2. python
+
+Execute in order:
+gcc backend1.c -o backend1
+gcc backend2.c -o backend2
+python gui.py
